@@ -8,4 +8,12 @@
 ====== ============================ ================================
 (2)     branch DatosPersonales
         checkout DatosPersonales
-(3)     
+(11)    stash 
+        checkout master
+(12)    checkout DatosPersonales
+        push origin DatosPersonales
+(13)                                La fusion actualmente podria realizarse mediante fast forward ya que no 
+                                    existe ningun tipo de conflicto entre master 
+                                    y las otras ramas permitiendo asi que la fusion se relaice simplemente 
+                                    desplazando la cabeza de master
+(14)    
