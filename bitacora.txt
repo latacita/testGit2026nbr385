@@ -14,3 +14,30 @@
         checkout Herramientas
 (9)     add "archivos modificados"
         commit -m "Paso 9"
+(11)    stash 
+        checkout master
+(12)    checkout DatosPersonales
+        push origin DatosPersonales
+(13)                                La fusion actualmente podria realizarse mediante fast forward ya que no 
+                                    existe ningun tipo de conflicto entre master 
+                                    y las otras ramas permitiendo asi que la fusion se relaice simplemente 
+                                    desplazando la cabeza de master
+(14)    add "archivos modificados"  LOS PASOS 14-16 aparecen en la bitacora en un commit posterior debido a un 
+                                    olvido de apuntarlos antes de realizar los commit correspondientes
+        commit -m "Paso 14"
+(15)    checkout Herramientas
+(16)    stash pop
+        add "archivos modificados"
+        commit -m "Paso 16"
+(17)    checkout master
+(18)    merge --no-ff Herramientas  Se debe de indicar que las fusion no sea por fast forward porque 
+                                    de lo contrario de manera autamatica esta la realizara fast forward ya que 
+                                    como master no posee ningun commit posterior a la creacon de la rama esta 
+                                    puede hacerse por ff moivendo la cabeza de master
+(19)    merge DatosPersonales       Ya no es necesario forzar a que esta sea crecursiva ya que al existir commits 
+                                    posteriores en master esta fusion se realizara automaticamente como recursiva.
+                                    Ademas cabe resaltar que la fusion no se hizo automaticamente sino que fue necesario 
+                                    la resolucion de conflictos en la bitacora
+(20)    add "archivos modificados"
+        commit -m "Paso 20"
+
