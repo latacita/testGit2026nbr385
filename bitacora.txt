@@ -8,4 +8,8 @@
 ====== ============================ ================================
 (2)     branch DatosPersonales
         checkout DatosPersonales
-(3)     
+(5)     add "archivos modificados"
+        commit -m "Paso 5"
+(7)     branch Herramientas
+        checkout Herramientas
+()
