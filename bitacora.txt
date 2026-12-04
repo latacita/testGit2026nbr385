@@ -12,4 +12,5 @@
         commit -m "Paso 5"
 (7)     branch Herramientas
         checkout Herramientas
-()
+(9)     add "archivos modificados"
+        commit -m "Paso 9"
