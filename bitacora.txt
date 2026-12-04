@@ -40,5 +40,11 @@
                                     la resolucion de conflictos en la bitacora
 (20)    add "archivos modificados"
         commit -m "Paso 20"
-
+(21)    tag -a master -m "FusionTerminada"
+(22)    pull                         Al ir a realizar el push con los cambios el repositorio tenia commits que debimos descargarnos
+        push                         y estos generaron conflictos en datosPrueba los cuales fueron resueltos para funalemnte hacer el push
+        add "archivos modificados"
+        commit -m "Paso 22"
+(23)    add "archivos modificados"
+        commit -m "Paso 23"
 
